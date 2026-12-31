@@ -1,0 +1,5 @@
+"region","orders","returned_orders","return_rate_pct","avg_days_to_ship"
+"Central",1203,52,4.32,2.98
+"East",1203,57,4.74,3.02
+"South",1217,114,9.37,2.99
+"West",1177,56,4.76,3.04

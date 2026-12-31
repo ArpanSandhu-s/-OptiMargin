@@ -1,0 +1,7 @@
+{
+  "source": "synthetic_demo",
+  "currency": "USD",
+  "target_source": "synthetic_plan",
+  "seed": 42,
+  "description": "Generated fictional transactions; not real company data."
+}

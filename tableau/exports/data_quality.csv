@@ -1,0 +1,7 @@
+﻿batch_id,source_name,mode,engine,status,started_at,completed_at,input_rows,accepted_rows,rejected_rows,acceptance_rate,rule_violations,duration_seconds
+e270d9fe-797c-4efb-b449-45cb9b871613,clean_baseline,audit,python_reference,COMPLETED,2026-12-24 13:18:41.391365+05:30,2026-12-24 13:18:44.004720+05:30,9951,9951,0,100.00,0,2.613355
+c992eae9-9b72-4573-b524-f742c3f06ee2,corrupted_batch,audit,python_reference,COMPLETED,2026-12-24 13:18:48.901377+05:30,2026-12-24 13:18:51.458029+05:30,9968,9951,17,99.83,18,2.556652
+6a297577-4f3e-44bd-9c13-6d5aabad1ee5,missing_target,audit,python_reference,COMPLETED,2026-12-24 13:18:56.126645+05:30,2026-12-24 13:18:56.826427+05:30,1,0,1,0.00,1,0.699782
+abf9bb3b-334f-4004-bfca-1f91695a1113,incremental_batch,incremental,python_reference,COMPLETED,2026-12-24 13:25:15.540005+05:30,2026-12-24 13:25:16.616061+05:30,13,13,0,100.00,0,1.076056
+160c493a-a437-4397-8802-62a3f6e0a923,rollback_batch,incremental,python_reference,FAILED,2026-12-24 13:25:47.627433+05:30,2026-12-24 13:25:47.627433+05:30,0,0,0,,0,0.000000
+be9f505b-3e75-4390-b117-47a53463b007,corrupted_batch,audit,alteryx_output_verified,COMPLETED,2026-12-29 12:14:13.683234+05:30,2026-12-29 12:14:15.751649+05:30,9968,9951,17,99.83,18,2.068415

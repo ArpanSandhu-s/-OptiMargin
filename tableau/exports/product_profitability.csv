@@ -1,0 +1,61 @@
+﻿product_id,product_name,category,subcategory,revenue,profit,units_sold,orders,profit_margin_pct,profit_rank,profitability
+P045,Phones Model 5,Technology,Phones,190115.10,60566.94,544,186,31.86,1,Profitable
+P049,Phones Model 9,Technology,Phones,193438.70,59921.54,522,168,30.98,2,Profitable
+P048,Phones Model 8,Technology,Phones,186273.15,57571.71,512,164,30.91,3,Profitable
+P050,Phones Model 10,Technology,Phones,179221.35,56671.86,471,150,31.62,4,Profitable
+P043,Phones Model 3,Technology,Phones,182527.80,56172.48,551,175,30.77,5,Profitable
+P047,Phones Model 7,Technology,Phones,178066.00,55326.88,497,167,31.07,6,Profitable
+P046,Phones Model 6,Technology,Phones,164818.50,52275.30,464,146,31.72,7,Profitable
+P044,Phones Model 4,Technology,Phones,156858.80,49109.27,461,144,31.31,8,Profitable
+P041,Phones Model 1,Technology,Phones,153247.50,47407.50,480,171,30.94,9,Profitable
+P042,Phones Model 2,Technology,Phones,138551.70,43414.77,423,140,31.33,10,Profitable
+P059,Accessories Model 9,Technology,Accessories,65694.80,21055.52,521,165,32.05,11,Profitable
+P060,Accessories Model 10,Technology,Accessories,60231.60,19060.47,457,152,31.65,12,Profitable
+P015,Tables Model 5,Furniture,Tables,199875.70,18054.06,494,166,9.03,13,Profitable
+P056,Accessories Model 6,Technology,Accessories,51997.25,16424.30,491,157,31.59,14,Profitable
+P017,Tables Model 7,Furniture,Tables,209001.60,16172.04,509,162,7.74,15,Profitable
+P040,Binders Model 10,Office Supplies,Binders,49982.40,15962.40,500,165,31.94,16,Profitable
+P058,Accessories Model 8,Technology,Accessories,52812.60,15916.02,454,148,30.14,17,Profitable
+P054,Accessories Model 4,Technology,Accessories,48909.25,15567.13,524,166,31.83,18,Profitable
+P057,Accessories Model 7,Technology,Accessories,47946.00,15203.64,426,145,31.71,19,Profitable
+P011,Tables Model 1,Furniture,Tables,186705.00,14841.00,496,156,7.95,20,Profitable
+P055,Accessories Model 5,Technology,Accessories,47044.80,14725.80,475,156,31.30,21,Profitable
+P014,Tables Model 4,Furniture,Tables,175588.80,14563.32,444,144,8.29,22,Profitable
+P016,Tables Model 6,Furniture,Tables,209350.25,14035.90,523,164,6.70,23,Profitable
+P039,Binders Model 9,Office Supplies,Binders,42616.95,13665.30,455,152,32.07,24,Profitable
+P019,Tables Model 9,Furniture,Tables,190989.70,12933.36,457,147,6.77,25,Profitable
+P029,Paper Model 9,Office Supplies,Paper,41046.75,12623.04,557,192,30.75,26,Profitable
+P037,Binders Model 7,Office Supplies,Binders,40468.05,12295.71,514,167,30.38,27,Profitable
+P052,Accessories Model 2,Technology,Accessories,37901.55,12031.23,472,168,31.74,28,Profitable
+P038,Binders Model 8,Office Supplies,Binders,37778.60,12017.90,435,155,31.81,29,Profitable
+P053,Accessories Model 3,Technology,Accessories,37341.50,11640.02,434,144,31.17,30,Profitable
+P020,Tables Model 10,Furniture,Tables,207944.55,11229.57,498,157,5.40,31,Profitable
+P013,Tables Model 3,Furniture,Tables,165903.20,11200.96,433,141,6.75,32,Profitable
+P051,Accessories Model 1,Technology,Accessories,34388.00,10901.60,466,150,31.70,33,Profitable
+P018,Tables Model 8,Furniture,Tables,185677.90,10853.25,455,153,5.85,34,Profitable
+P036,Binders Model 6,Office Supplies,Binders,34320.00,10732.80,468,146,31.27,35,Profitable
+P030,Paper Model 10,Office Supplies,Paper,33822.80,10648.88,418,132,31.48,36,Profitable
+P028,Paper Model 8,Office Supplies,Paper,33433.20,10216.44,498,152,30.56,37,Profitable
+P035,Binders Model 5,Office Supplies,Binders,30809.65,9884.20,455,160,32.08,38,Profitable
+P026,Paper Model 6,Office Supplies,Paper,30039.00,9551.40,542,179,31.80,39,Profitable
+P027,Paper Model 7,Office Supplies,Paper,27530.30,8957.90,440,150,32.54,40,Profitable
+P008,Chairs Model 8,Furniture,Chairs,105003.30,8754.84,502,162,8.34,41,Profitable
+P034,Binders Model 4,Office Supplies,Binders,27393.30,8474.40,455,150,30.94,42,Profitable
+P012,Tables Model 2,Furniture,Tables,176196.35,8344.82,477,153,4.74,43,Profitable
+P009,Chairs Model 9,Furniture,Chairs,101721.60,8089.60,475,154,7.95,44,Profitable
+P010,Chairs Model 10,Furniture,Chairs,103937.60,7947.86,474,162,7.65,45,Profitable
+P025,Paper Model 5,Office Supplies,Paper,23643.30,7415.76,486,152,31.37,46,Profitable
+P004,Chairs Model 4,Furniture,Chairs,97030.05,7350.46,527,168,7.58,47,Profitable
+P006,Chairs Model 6,Furniture,Chairs,97019.75,7268.55,496,161,7.49,48,Profitable
+P002,Chairs Model 2,Furniture,Chairs,88813.35,7205.67,512,170,8.11,49,Profitable
+P032,Binders Model 2,Office Supplies,Binders,22950.20,7127.12,483,160,31.05,50,Profitable
+P033,Binders Model 3,Office Supplies,Binders,22517.35,6905.95,420,144,30.67,51,Profitable
+P005,Chairs Model 5,Furniture,Chairs,94893.60,6586.92,503,169,6.94,52,Profitable
+P024,Paper Model 4,Office Supplies,Paper,20525.20,6180.10,495,157,30.11,53,Profitable
+P031,Binders Model 1,Office Supplies,Binders,19399.50,5876.55,477,156,30.29,54,Profitable
+P001,Chairs Model 1,Furniture,Chairs,86430.00,5426.00,526,170,6.28,55,Profitable
+P003,Chairs Model 3,Furniture,Chairs,80528.20,5388.52,456,153,6.69,56,Profitable
+P023,Paper Model 3,Office Supplies,Paper,16011.45,4905.81,452,149,30.64,57,Profitable
+P007,Chairs Model 7,Furniture,Chairs,106443.70,4702.06,546,174,4.42,58,Profitable
+P022,Paper Model 2,Office Supplies,Paper,13211.20,4078.72,453,137,30.87,59,Profitable
+P021,Paper Model 1,Office Supplies,Paper,11800.00,3657.25,517,164,30.99,60,Profitable

@@ -1,0 +1,110 @@
+[
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9578,
+    "rule_code": "DQ001",
+    "field_name": "sales_line_id"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9579,
+    "rule_code": "DQ002",
+    "field_name": "order_id"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9580,
+    "rule_code": "DQ003",
+    "field_name": "customer_id"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9581,
+    "rule_code": "DQ004",
+    "field_name": "sales"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9582,
+    "rule_code": "DQ005",
+    "field_name": "quantity"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9583,
+    "rule_code": "DQ006",
+    "field_name": "discount"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9584,
+    "rule_code": "DQ007",
+    "field_name": "discount"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9585,
+    "rule_code": "DQ008",
+    "field_name": "order_date"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9586,
+    "rule_code": "DQ009",
+    "field_name": "ship_date"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9587,
+    "rule_code": "DQ010",
+    "field_name": "profit"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9588,
+    "rule_code": "DQ015",
+    "field_name": "product_name"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9589,
+    "rule_code": "DQ013",
+    "field_name": "order_id"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9590,
+    "rule_code": "DQ016",
+    "field_name": "customer_id"
+  },
+  {
+    "source_file": "returns.csv",
+    "source_row_number": 281,
+    "rule_code": "DQ011",
+    "field_name": "order_id"
+  },
+  {
+    "source_file": "targets.csv",
+    "source_row_number": 98,
+    "rule_code": "DQ012",
+    "field_name": "month_start"
+  },
+  {
+    "source_file": "targets.csv",
+    "source_row_number": 99,
+    "rule_code": "DQ017",
+    "field_name": "month_start"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9591,
+    "rule_code": "DQ005",
+    "field_name": "quantity"
+  },
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 9591,
+    "rule_code": "DQ006",
+    "field_name": "discount"
+  }
+]

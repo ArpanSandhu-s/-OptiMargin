@@ -1,0 +1,5 @@
+﻿region,revenue,profit,units_sold,orders,returned_orders,avg_days_to_ship,profit_margin_pct,return_rate_pct
+East,1411450.85,264488.95,7219,1203,57,3.02,18.74,4.74
+South,1387471.75,262420.90,7318,1217,114,2.99,18.91,9.37
+West,1418645.50,267509.71,7195,1177,56,3.04,18.86,4.76
+Central,1438171.25,278670.81,7236,1203,52,2.98,19.38,4.32

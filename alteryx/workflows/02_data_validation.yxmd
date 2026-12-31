@@ -1,0 +1,3442 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="486" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>orders.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="source_row_number" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="sales_line_id" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="order_id" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="order_date" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="ship_date" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="ship_mode" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="customer_id" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="customer_name" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="segment" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="product_id" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="source_product_id" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="product_name" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="category" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="subcategory" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="country" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="region" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="state" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="city" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="quantity" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="sales" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="profit" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+            <Field name="discount" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\orders.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="618" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" type="Int32" size="4" />
+            <SelectField field="sales_line_id" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="order_id" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="order_date" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="ship_date" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="ship_mode" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="customer_id" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="customer_name" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="segment" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="product_id" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="source_product_id" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="product_name" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="category" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="subcategory" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="country" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="region" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="state" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="city" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="quantity" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="sales" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="profit" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="discount" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="762" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_b589a70ac79842b3838ff46fcd8b2800~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="486" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\returns.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>returns.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="source_row_number" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\returns.csv" type="V_String" />
+            <Field name="order_id" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\returns.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="630" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" type="Int32" size="4" />
+            <SelectField field="order_id" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="750" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_825900bedc8d450aa6afce586203270c~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="318" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\targets.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>targets.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="source_row_number" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\targets.csv" type="V_String" />
+            <Field name="month_start" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\targets.csv" type="V_String" />
+            <Field name="region" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\targets.csv" type="V_String" />
+            <Field name="revenue_target" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\targets.csv" type="V_String" />
+            <Field name="source" size="254" source="File: E:\OptiMargin_Phase1\OptiMargin\alteryx\phase2_handoff\input\targets.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="474" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" type="Int32" size="4" />
+            <SelectField field="month_start" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="region" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="revenue_target" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="source" selected="True" type="V_WString" size="2147483647" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="918" y="534" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_dd2e8a98fb774e8f8bea6228c27e6bb8~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="570" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF IsNull([month_start]) THEN 1&#xA;ELSEIF REGEX_Match(&#xA;    Trim([month_start]),&#xA;    &quot;^[0-9]{4}-(0[1-9]|1[0-2])-01$&quot;&#xA;)&#xA;AND Left(Trim([month_start]), 4) != &quot;0000&quot;&#xA;THEN 0&#xA;ELSE 1&#xA;ENDIF" field="invalid_month" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([revenue_target]) THEN 1&#xA;ELSEIF NOT REGEX_Match(&#xA;    Trim([revenue_target]),&#xA;    &quot;^[+]?[0-9]+([.][0-9]+)?$&quot;&#xA;) THEN 1&#xA;ELSEIF Round(ToNumber([revenue_target]), 0.01) &lt;= 0 THEN 1&#xA;ELSEIF ToNumber([revenue_target]) &gt;= 10000000000000000 THEN 1&#xA;ELSE 0&#xA;ENDIF" field="invalid_revenue" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([source]) THEN 1&#xA;ELSEIF Trim([source]) = &quot;synthetic_plan&quot; THEN 0&#xA;ELSE 1&#xA;ENDIF" field="invalid_source" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>invalid_month = IF IsNull([month_start]) THEN 1
+ELSEIF REGEX_Match(
+    Trim([mo...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="726" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[invalid_month] = 0
+AND [invalid_revenue] = 0
+AND [invalid_source] = 0</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[invalid_month] = 0
+AND [invalid_revenue] = 0
+AND [invalid_source] = 0</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="858" y="558" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_cf6e200da30349339c3e5948b656c252~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="762" y="402" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="region" action="GroupBy" rename="region" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="906" y="402" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_48ad36654c004cd096b951f08fd6a7da~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="846" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="region" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="region" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_region" selected="False" rename="Right_region" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1074" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="0">
+            <Field field="month_start" order="Ascending" />
+            <Field field="region" order="Ascending" />
+            <Field field="source_row_number" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>month_start - Ascending
+region - Ascending
+source_row_number - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="1146" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="month_start" />
+            <Field field="region" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1218" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_e79ea2e843f44d65bab74a5d5e16002b~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1218" y="486" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_6695bb5b0e6f4112992d54b5fccd1f40~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="25">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MultiFieldFormula.MultiFieldFormula">
+        <Position x="762" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldType>Text</FieldType>
+          <Fields orderChanged="True">
+            <Field name="sales_line_id" />
+            <Field name="order_id" />
+            <Field name="order_date" />
+            <Field name="ship_date" />
+            <Field name="ship_mode" />
+            <Field name="customer_id" />
+            <Field name="subcategory" />
+            <Field name="country" />
+            <Field name="region" />
+            <Field name="discount" />
+            <Field name="profit" />
+            <Field name="customer_name" />
+            <Field name="segment" />
+            <Field name="product_id" />
+            <Field name="source_product_id" />
+            <Field name="state" />
+            <Field name="city" />
+            <Field name="quantity" />
+            <Field name="sales" />
+            <Field name="product_name" />
+            <Field name="category" />
+            <Field name="*Unknown" selected="False" />
+          </Fields>
+          <CopyOutput value="False" />
+          <Expression>IF IsNull([_CurrentField_]) THEN "" ELSE Trim([_CurrentField_]) ENDIF</Expression>
+          <ChangeFieldType value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>IF IsNull([_CurrentField_]) THEN "" ELSE Trim([_CurrentField_...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMultiFieldFormula" />
+    </Node>
+    <Node ToolID="26">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="894" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF IsEmpty([order_id]) THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_order_id" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsEmpty([customer_id]) THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_customer_id" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsEmpty([sales_line_id])&#xA;OR IsEmpty([order_date])&#xA;OR IsEmpty([ship_date])&#xA;OR IsEmpty([ship_mode])&#xA;OR IsEmpty([customer_name])&#xA;OR IsEmpty([segment])&#xA;OR IsEmpty([product_id])&#xA;OR IsEmpty([source_product_id])&#xA;OR IsEmpty([product_name])&#xA;OR IsEmpty([category])&#xA;OR IsEmpty([subcategory])&#xA;OR IsEmpty([country])&#xA;OR IsEmpty([region])&#xA;OR IsEmpty([state])&#xA;OR IsEmpty([city])&#xA;OR IsEmpty([quantity])&#xA;OR IsEmpty([sales])&#xA;OR IsEmpty([profit])&#xA;OR IsEmpty([discount])&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_required" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF NOT REGEX_Match([quantity], &quot;^[+]?[0-9]+$&quot;) THEN 1&#xA;ELSEIF ToNumber([quantity]) &lt;= 0 THEN 1&#xA;ELSEIF ToNumber([quantity]) &gt; 2147483647 THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_quantity" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF NOT REGEX_Match([sales], &quot;^[+-]?[0-9]+([.][0-9]+)?$&quot;)&#xA;THEN 1&#xA;ELSEIF ABS(ToNumber([sales])) &gt;= 10000000000000000&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_numeric_sales" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF NOT REGEX_Match([profit], &quot;^[+-]?[0-9]+([.][0-9]+)?$&quot;)&#xA;THEN 1&#xA;ELSEIF ABS(ToNumber([profit])) &gt;= 10000000000000000&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_numeric_profit" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF NOT REGEX_Match([discount], &quot;^[+-]?[0-9]+([.][0-9]+)?$&quot;)&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_numeric_discount" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF [bad_numeric_sales] = 1 THEN 0&#xA;ELSEIF ToNumber([sales]) &lt; 0 THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_sales" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF [bad_numeric_discount] = 1 THEN 0&#xA;ELSEIF ToNumber([discount]) &gt; 1 THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_discount_high" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF [bad_numeric_discount] = 1 THEN 0&#xA;ELSEIF ToNumber([discount]) &lt; 0 THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_discount_low" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="[bad_order_id]&#xA;+ [bad_customer_id]&#xA;+ [bad_required]&#xA;+ [bad_quantity]&#xA;+ [bad_numeric_sales]&#xA;+ [bad_numeric_profit]&#xA;+ [bad_numeric_discount]&#xA;+ [bad_sales]&#xA;+ [bad_discount_high]&#xA;+ [bad_discount_low]" field="basic_error_count" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>bad_order_id = IF IsEmpty([order_id]) THEN 1
+ELSE 0
+ENDIF
+bad_customer_id = IF I...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="27">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1086" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[total_error_count] = 0</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[total_error_count] = 0</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1182" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_a4672561a54f44aea8e81f11bacba601~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1182" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_96e584de96f140a3a0294a5a732c5fc7~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="990" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF NOT REGEX_Match(&#xA;    [order_date],&#xA;    &quot;^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$&quot;&#xA;) THEN 1&#xA;ELSEIF IsNull(DateTimeParse([order_date], &quot;%Y-%m-%d&quot;))&#xA;THEN 1&#xA;ELSEIF DateTimeFormat(&#xA;    DateTimeParse([order_date], &quot;%Y-%m-%d&quot;),&#xA;    &quot;%Y-%m-%d&quot;&#xA;) != [order_date]&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_order_date" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF NOT REGEX_Match(&#xA;    [ship_date],&#xA;    &quot;^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$&quot;&#xA;) THEN 1&#xA;ELSEIF IsNull(DateTimeParse([ship_date], &quot;%Y-%m-%d&quot;))&#xA;THEN 1&#xA;ELSEIF DateTimeFormat(&#xA;    DateTimeParse([ship_date], &quot;%Y-%m-%d&quot;),&#xA;    &quot;%Y-%m-%d&quot;&#xA;) != [ship_date]&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_ship_date" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF [bad_order_date] = 1 OR [bad_ship_date] = 1&#xA;THEN 0&#xA;ELSEIF [ship_date] &lt; [order_date]&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_ship_sequence" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="[basic_error_count]&#xA;+ [bad_order_date]&#xA;+ [bad_ship_date]&#xA;+ [bad_ship_sequence]" field="total_error_count" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>bad_order_date = IF NOT REGEX_Match(
+    [order_date],
+    "^[0-9]{4}-(0[1-9]|1[...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="36">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1314" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="Left([order_date], 7) + &quot;-01&quot;" field="order_month" size="10" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[order_month = Left([order_date], 7) + "-01"
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="37">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1470" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="order_month" />
+            <Field field="region" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="month_start" />
+            <Field field="region" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_source_row_number" selected="False" rename="Right_source_row_number" input="Right_" />
+                <SelectField field="Right_month_start" selected="False" input="Right_" />
+                <SelectField field="Right_region" selected="False" rename="Right_region" input="Right_" />
+                <SelectField field="Right_revenue_target" selected="False" input="Right_" />
+                <SelectField field="Right_source" selected="False" input="Right_" />
+                <SelectField field="Right_invalid_month" selected="False" input="Right_" />
+                <SelectField field="Right_invalid_revenue" selected="False" input="Right_" />
+                <SelectField field="Right_invalid_source" selected="False" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="45">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1590" y="246" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Layout>
+            <View1>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+          </Layout>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_44258a2aee754c2abeccdf658a812da9~.yxdb</TempFile>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="46">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1590" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="0">
+            <Field field="sales_line_id" order="Ascending" />
+            <Field field="source_row_number" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>sales_line_id - Ascending
+source_row_number - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="47">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="1674" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="sales_line_id" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="48">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1746" y="246" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Layout>
+            <View1>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+          </Layout>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_83a5ea30c26e46dfb2bdb9c1507ea13d~.yxdb</TempFile>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="49">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1746" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_49da0fadcfe9448c8985ebe2bae638aa~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="50">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1746" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="0">
+            <Field field="order_id" order="Ascending" />
+            <Field field="source_row_number" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>order_id - Ascending
+source_row_number - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="51">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="1854" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="order_id" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="52">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1938" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="False" />
+            <SelectField field="sales_line_id" selected="False" />
+            <SelectField field="order_date" selected="True" rename="ref_order_date" />
+            <SelectField field="ship_date" selected="True" rename="ref_ship_date" />
+            <SelectField field="ship_mode" selected="True" rename="ref_ship_mode" />
+            <SelectField field="customer_id" selected="True" rename="ref_customer_id" />
+            <SelectField field="customer_name" selected="False" />
+            <SelectField field="segment" selected="False" />
+            <SelectField field="product_id" selected="False" />
+            <SelectField field="source_product_id" selected="False" />
+            <SelectField field="product_name" selected="False" />
+            <SelectField field="category" selected="False" />
+            <SelectField field="subcategory" selected="False" />
+            <SelectField field="country" selected="True" rename="ref_country" />
+            <SelectField field="region" selected="True" rename="ref_region" />
+            <SelectField field="state" selected="True" rename="ref_state" />
+            <SelectField field="city" selected="True" rename="ref_city" />
+            <SelectField field="quantity" selected="False" />
+            <SelectField field="sales" selected="False" />
+            <SelectField field="profit" selected="False" />
+            <SelectField field="discount" selected="False" />
+            <SelectField field="bad_order_id" selected="False" />
+            <SelectField field="bad_customer_id" selected="False" />
+            <SelectField field="bad_required" selected="False" />
+            <SelectField field="bad_quantity" selected="False" />
+            <SelectField field="bad_numeric_sales" selected="False" />
+            <SelectField field="bad_numeric_profit" selected="False" />
+            <SelectField field="bad_numeric_discount" selected="False" />
+            <SelectField field="bad_sales" selected="False" />
+            <SelectField field="bad_discount_high" selected="False" />
+            <SelectField field="bad_discount_low" selected="False" />
+            <SelectField field="basic_error_count" selected="False" />
+            <SelectField field="bad_order_date" selected="False" />
+            <SelectField field="bad_ship_date" selected="False" />
+            <SelectField field="bad_ship_sequence" selected="False" />
+            <SelectField field="total_error_count" selected="False" />
+            <SelectField field="order_month" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="53">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="2082" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="order_id" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="order_id" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_order_id" selected="False" rename="Right_order_id" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="54">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2166" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF [customer_id] != [ref_customer_id] OR [country] != [ref_country] OR [region] != [ref_region] OR [state] != [ref_state] OR [city] != [ref_city] OR [order_date] != [ref_order_date] OR [ship_date] != [ref_ship_date] OR [ship_mode] != [ref_ship_mode] THEN 1 ELSE 0 ENDIF" field="bad_order_header" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>bad_order_header = IF [customer_id] != [ref_customer_id] OR [country] != [ref_co...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="55">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1854" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[bad_order_header] = 0</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[bad_order_header] = 0</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="56">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1926" y="282" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_503d906a64864e69b1c24f6017bd05b6~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="57">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1926" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_71ad0b6e998d4f32a8b5fe8870a6099c~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="58">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="2022" y="306" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="0">
+            <Field field="customer_id" order="Ascending" />
+            <Field field="source_row_number" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>customer_id - Ascending
+source_row_number - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="59">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="2094" y="306" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="customer_id" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="60">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="2178" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="False" />
+            <SelectField field="sales_line_id" selected="False" />
+            <SelectField field="order_id" selected="False" />
+            <SelectField field="order_date" selected="False" />
+            <SelectField field="ship_date" selected="False" />
+            <SelectField field="ship_mode" selected="False" />
+            <SelectField field="customer_name" selected="True" rename="ref_customer_name" />
+            <SelectField field="segment" selected="True" rename="ref_segment" />
+            <SelectField field="product_id" selected="False" />
+            <SelectField field="source_product_id" selected="False" />
+            <SelectField field="product_name" selected="False" />
+            <SelectField field="category" selected="False" />
+            <SelectField field="subcategory" selected="False" />
+            <SelectField field="country" selected="False" />
+            <SelectField field="region" selected="False" />
+            <SelectField field="state" selected="False" />
+            <SelectField field="city" selected="False" />
+            <SelectField field="quantity" selected="False" />
+            <SelectField field="sales" selected="False" />
+            <SelectField field="profit" selected="False" />
+            <SelectField field="discount" selected="False" />
+            <SelectField field="bad_order_id" selected="False" />
+            <SelectField field="bad_customer_id" selected="False" />
+            <SelectField field="bad_required" selected="False" />
+            <SelectField field="bad_quantity" selected="False" />
+            <SelectField field="bad_numeric_sales" selected="False" />
+            <SelectField field="bad_numeric_profit" selected="False" />
+            <SelectField field="bad_numeric_discount" selected="False" />
+            <SelectField field="bad_sales" selected="False" />
+            <SelectField field="bad_discount_high" selected="False" />
+            <SelectField field="bad_discount_low" selected="False" />
+            <SelectField field="basic_error_count" selected="False" />
+            <SelectField field="bad_order_date" selected="False" />
+            <SelectField field="bad_ship_date" selected="False" />
+            <SelectField field="bad_ship_sequence" selected="False" />
+            <SelectField field="total_error_count" selected="False" />
+            <SelectField field="order_month" selected="False" />
+            <SelectField field="ref_order_date" selected="False" />
+            <SelectField field="ref_ship_date" selected="False" />
+            <SelectField field="ref_ship_mode" selected="False" />
+            <SelectField field="ref_customer_id" selected="False" />
+            <SelectField field="ref_country" selected="False" />
+            <SelectField field="ref_region" selected="False" />
+            <SelectField field="ref_state" selected="False" />
+            <SelectField field="ref_city" selected="False" />
+            <SelectField field="bad_order_header" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="61">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="2190" y="414" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="customer_id" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="customer_id" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_customer_id" selected="False" rename="Right_customer_id" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="62">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1818" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF [customer_name] != [ref_customer_name]&#xA;OR [segment] != [ref_segment]&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_customer_consistency" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>bad_customer_consistency = IF [customer_name] != [ref_customer_name]
+OR [segment...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="63">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1914" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[bad_customer_consistency] = 0</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[bad_customer_consistency] = 0</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="64">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1974" y="510" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_b767e74ffa834fc184d750ad38ab832d~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="65">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1974" y="570" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_6f12d6655174410b91ac2b83a64b6bf6~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="67">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="2070" y="534" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="0">
+            <Field field="product_id" order="Ascending" />
+            <Field field="source_row_number" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>product_id - Ascending
+source_row_number - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="68">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="2142" y="534" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="product_id" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="69">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="2238" y="522" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="False" />
+            <SelectField field="sales_line_id" selected="False" />
+            <SelectField field="order_id" selected="False" />
+            <SelectField field="order_date" selected="False" />
+            <SelectField field="ship_date" selected="False" />
+            <SelectField field="ship_mode" selected="False" />
+            <SelectField field="customer_id" selected="False" />
+            <SelectField field="customer_name" selected="False" />
+            <SelectField field="segment" selected="False" />
+            <SelectField field="source_product_id" selected="True" rename="ref_source_product_id" />
+            <SelectField field="product_name" selected="True" rename="ref_product_name" />
+            <SelectField field="category" selected="True" rename="ref_category" />
+            <SelectField field="subcategory" selected="True" rename="ref_subcategory" />
+            <SelectField field="country" selected="False" />
+            <SelectField field="region" selected="False" />
+            <SelectField field="state" selected="False" />
+            <SelectField field="city" selected="False" />
+            <SelectField field="quantity" selected="False" />
+            <SelectField field="sales" selected="False" />
+            <SelectField field="profit" selected="False" />
+            <SelectField field="discount" selected="False" />
+            <SelectField field="bad_order_id" selected="False" />
+            <SelectField field="bad_customer_id" selected="False" />
+            <SelectField field="bad_required" selected="False" />
+            <SelectField field="bad_quantity" selected="False" />
+            <SelectField field="bad_numeric_sales" selected="False" />
+            <SelectField field="bad_numeric_profit" selected="False" />
+            <SelectField field="bad_numeric_discount" selected="False" />
+            <SelectField field="bad_sales" selected="False" />
+            <SelectField field="bad_discount_high" selected="False" />
+            <SelectField field="bad_discount_low" selected="False" />
+            <SelectField field="basic_error_count" selected="False" />
+            <SelectField field="bad_order_date" selected="False" />
+            <SelectField field="bad_ship_date" selected="False" />
+            <SelectField field="bad_ship_sequence" selected="False" />
+            <SelectField field="total_error_count" selected="False" />
+            <SelectField field="order_month" selected="False" />
+            <SelectField field="ref_order_date" selected="False" />
+            <SelectField field="ref_ship_date" selected="False" />
+            <SelectField field="ref_ship_mode" selected="False" />
+            <SelectField field="ref_customer_id" selected="False" />
+            <SelectField field="ref_country" selected="False" />
+            <SelectField field="ref_region" selected="False" />
+            <SelectField field="ref_state" selected="False" />
+            <SelectField field="ref_city" selected="False" />
+            <SelectField field="bad_order_header" selected="False" />
+            <SelectField field="ref_customer_name" selected="False" />
+            <SelectField field="ref_segment" selected="False" />
+            <SelectField field="bad_customer_consistency" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="70">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="2142" y="666" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="product_id" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="product_id" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_product_id" selected="False" rename="Right_product_id" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="71">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2214" y="666" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF [source_product_id] != [ref_source_product_id]&#xA;OR [product_name] != [ref_product_name]&#xA;OR [category] != [ref_category]&#xA;OR [subcategory] != [ref_subcategory]&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="bad_product_consistency" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>bad_product_consistency = IF [source_product_id] != [ref_source_product_id]
+OR [...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="72">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="2286" y="666" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[bad_product_consistency] = 0</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[bad_product_consistency] = 0</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="73">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="2346" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_30b13f3906534d2daf07645557cb62a5~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="74">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="2346" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_48bcb92f51a74c6b864063485504520a~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="75">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="2418" y="594" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="order_id" action="GroupBy" rename="order_id" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="76">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1002" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="order_id" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="order_id" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_order_id" selected="False" rename="Right_order_id" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="77">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1098" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_685f444740144da9beb0d3cb5874ee7e~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="78">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1158" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="0">
+            <Field field="order_id" order="Ascending" />
+            <Field field="source_row_number" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>order_id - Ascending
+source_row_number - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="79">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="1254" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="order_id" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="80">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1338" y="582" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_183b0cc564fd46ed84587ae45fe9a309~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="81">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1338" y="666" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_54cd420e32ae46aebc6a4659c011069c~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="82">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="858" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF IsNull([order_id]) THEN &quot;&quot;&#xA;ELSE Trim([order_id])&#xA;ENDIF" field="order_id" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[order_id = IF IsNull([order_id]) THEN ""
+ELSE Trim([order_id])
+ENDIF
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="83">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="2430" y="654" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="sales_line_id" selected="True" />
+            <SelectField field="order_id" selected="True" />
+            <SelectField field="order_date" selected="True" />
+            <SelectField field="ship_date" selected="True" />
+            <SelectField field="ship_mode" selected="True" />
+            <SelectField field="customer_id" selected="True" />
+            <SelectField field="customer_name" selected="True" />
+            <SelectField field="segment" selected="True" />
+            <SelectField field="product_id" selected="True" />
+            <SelectField field="source_product_id" selected="True" />
+            <SelectField field="product_name" selected="True" />
+            <SelectField field="category" selected="True" />
+            <SelectField field="subcategory" selected="True" />
+            <SelectField field="country" selected="True" />
+            <SelectField field="region" selected="True" />
+            <SelectField field="state" selected="True" />
+            <SelectField field="city" selected="True" />
+            <SelectField field="quantity" selected="True" />
+            <SelectField field="sales" selected="True" />
+            <SelectField field="profit" selected="True" />
+            <SelectField field="discount" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="84">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="2550" y="654" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">E:\OptiMargin_Phase1\alteryx\phase2_handoff\native_output\accepted_orders.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>65001</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>accepted_orders.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="85">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1410" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="order_id" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="86">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1506" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">E:\OptiMargin_Phase1\alteryx\phase2_handoff\native_output\accepted_returns.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>65001</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>accepted_returns.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="87">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1398" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="month_start" selected="True" />
+            <SelectField field="region" selected="True" />
+            <SelectField field="revenue_target" selected="True" />
+            <SelectField field="source" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="88">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1506" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">E:\OptiMargin_Phase1\alteryx\phase2_handoff\native_output\accepted_targets.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>65001</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>accepted_targets.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="90">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1086" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="bad_order_id" selected="True" rename="DQ002_order_id" />
+            <SelectField field="bad_customer_id" selected="True" rename="DQ003_customer_id" />
+            <SelectField field="bad_quantity" selected="True" rename="DQ005_quantity" />
+            <SelectField field="bad_numeric_sales" selected="True" rename="DQ010_sales" />
+            <SelectField field="bad_numeric_profit" selected="True" rename="DQ010_profit" />
+            <SelectField field="bad_numeric_discount" selected="True" rename="DQ010_discount" />
+            <SelectField field="bad_sales" selected="True" rename="DQ004_sales" />
+            <SelectField field="bad_discount_high" selected="True" rename="DQ006_discount" />
+            <SelectField field="bad_discount_low" selected="True" rename="DQ007_discount" />
+            <SelectField field="bad_order_date" selected="True" rename="DQ008_order_date" />
+            <SelectField field="bad_ship_date" selected="True" rename="DQ008_ship_date" />
+            <SelectField field="bad_ship_sequence" selected="True" rename="DQ009_ship_date" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="91">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1170" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="source_row_number" />
+          </KeyFields>
+          <DataFields>
+            <Field field="source_row_number" selected="False" />
+            <Field field="DQ002_order_id" selected="True" />
+            <Field field="DQ003_customer_id" selected="True" />
+            <Field field="DQ005_quantity" selected="True" />
+            <Field field="DQ010_sales" selected="True" />
+            <Field field="DQ010_profit" selected="True" />
+            <Field field="DQ010_discount" selected="True" />
+            <Field field="DQ004_sales" selected="True" />
+            <Field field="DQ006_discount" selected="True" />
+            <Field field="DQ007_discount" selected="True" />
+            <Field field="DQ008_order_date" selected="True" />
+            <Field field="DQ008_ship_date" selected="True" />
+            <Field field="DQ009_ship_date" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="92">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1266" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[Value] = 1</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Value] = 1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="93">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1362" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;orders.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="Left([Name], 5)" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="Substring([Name], 6)" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="[rule_code] + &quot;: Validation failed for &quot; + [field_name]" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "orders.csv"
+rule_code = Left([Name], 5)
+field_name = Substring([N...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="94">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1458" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Name" selected="False" />
+            <SelectField field="Value" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="96">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1554" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_738d8c9ea5c44a9a81bb6580c1ea7259~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="97">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1170" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="source_row_number" />
+          </KeyFields>
+          <DataFields>
+            <Field field="source_row_number" selected="False" />
+            <Field field="sales_line_id" selected="True" />
+            <Field field="order_id" selected="False" />
+            <Field field="order_date" selected="True" />
+            <Field field="ship_date" selected="True" />
+            <Field field="ship_mode" selected="True" />
+            <Field field="customer_id" selected="False" />
+            <Field field="customer_name" selected="True" />
+            <Field field="segment" selected="True" />
+            <Field field="product_id" selected="True" />
+            <Field field="source_product_id" selected="True" />
+            <Field field="product_name" selected="True" />
+            <Field field="category" selected="True" />
+            <Field field="subcategory" selected="True" />
+            <Field field="country" selected="True" />
+            <Field field="region" selected="True" />
+            <Field field="state" selected="True" />
+            <Field field="city" selected="True" />
+            <Field field="quantity" selected="True" />
+            <Field field="sales" selected="True" />
+            <Field field="profit" selected="True" />
+            <Field field="discount" selected="True" />
+            <Field field="bad_order_id" selected="True" />
+            <Field field="bad_customer_id" selected="True" />
+            <Field field="bad_required" selected="True" />
+            <Field field="bad_quantity" selected="True" />
+            <Field field="bad_numeric_sales" selected="True" />
+            <Field field="bad_numeric_profit" selected="True" />
+            <Field field="bad_numeric_discount" selected="True" />
+            <Field field="bad_sales" selected="True" />
+            <Field field="bad_discount_high" selected="True" />
+            <Field field="bad_discount_low" selected="True" />
+            <Field field="basic_error_count" selected="True" />
+            <Field field="bad_order_date" selected="True" />
+            <Field field="bad_ship_date" selected="True" />
+            <Field field="bad_ship_sequence" selected="True" />
+            <Field field="total_error_count" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="98">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1266" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>IsNull([Value]) OR Trim([Value]) = ""</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>IsNull([Value]) OR Trim([Value]) = ""</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="99">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1374" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;orders.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="Left([Name], 5)" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="Substring([Name], 6)" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="[rule_code] + &quot;: Validation failed for &quot; + [field_name]" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "orders.csv"
+rule_code = Left([Name], 5)
+field_name = Substring([N...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="100">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1482" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Name" selected="False" />
+            <SelectField field="Value" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="101">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1566" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_e51043a12956421487b05fe33b3cd6c5~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="102">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="798" y="750" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="invalid_month" selected="True" rename="DQ017_month_start" />
+            <SelectField field="invalid_revenue" selected="True" rename="DQ017_revenue_target" />
+            <SelectField field="invalid_source" selected="True" rename="DQ017_source" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="103">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="894" y="750" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="source_row_number" />
+          </KeyFields>
+          <DataFields>
+            <Field field="source_row_number" selected="False" />
+            <Field field="DQ017_month_start" selected="True" />
+            <Field field="DQ017_revenue_target" selected="True" />
+            <Field field="DQ017_source" selected="True" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="104">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="990" y="750" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[Value] = 1</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Value] = 1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="105">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1074" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;targets.csv&quot;" field="source_file" size="1073741823" type="V_WString" enabled="true" />
+            <FormulaField expression="Left([Name], 5)" field="rule_code" size="1073741823" type="V_WString" enabled="true" />
+            <FormulaField expression="Substring([Name], 6)" field="field_name" size="1073741823" type="V_WString" enabled="true" />
+            <FormulaField expression="[rule_code] + &quot;: Validation failed for &quot; + [field_name]" field="error_message" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "targets.csv"
+rule_code = Left([Name], 5)
+field_name = Substring([...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="106">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1158" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Name" selected="False" />
+            <SelectField field="Value" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="108">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1242" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\Dell\AppData\Local\Temp\Alteryx\Engine_43500_16d35234ef8b496e8b5641226c2a2873_\Engine_43500_8d672e9a2d8e483191476a15eb7c72fa~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="109">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1494" y="882" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="114">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1338" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;orders.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ015&quot;" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;product_name&quot;" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;Missing required field: product_name&quot;&#xA;" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "orders.csv"
+rule_code = "DQ015"
+field_name = "product_name"
+error...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="115">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1410" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="116">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1266" y="786" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="117">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1350" y="786" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="118">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1626" y="726" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;targets.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ012&quot;" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;month_start&quot;" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ012: Duplicate target month_start&quot;" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "targets.csv"
+rule_code = "DQ012"
+field_name = "month_start"
+error...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="119">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1698" y="726" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="month_start" selected="False" />
+            <SelectField field="region" selected="False" />
+            <SelectField field="revenue_target" selected="False" />
+            <SelectField field="source" selected="False" />
+            <SelectField field="invalid_month" selected="False" />
+            <SelectField field="invalid_revenue" selected="False" />
+            <SelectField field="invalid_source" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="122">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1626" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;returns.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ011&quot;" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;order_id&quot;" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ011: Orphan return order_id&quot;" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "returns.csv"
+rule_code = "DQ011"
+field_name = "order_id"
+error_me...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="123">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1710" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="order_id" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="127">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="2118" y="750" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="sales_line_id" selected="False" />
+            <SelectField field="order_id" selected="False" />
+            <SelectField field="order_date" selected="False" />
+            <SelectField field="ship_date" selected="False" />
+            <SelectField field="ship_mode" selected="False" />
+            <SelectField field="customer_id" selected="False" />
+            <SelectField field="customer_name" selected="False" />
+            <SelectField field="segment" selected="False" />
+            <SelectField field="product_id" selected="False" />
+            <SelectField field="source_product_id" selected="False" />
+            <SelectField field="product_name" selected="False" />
+            <SelectField field="category" selected="False" />
+            <SelectField field="subcategory" selected="False" />
+            <SelectField field="country" selected="False" />
+            <SelectField field="region" selected="False" />
+            <SelectField field="state" selected="False" />
+            <SelectField field="city" selected="False" />
+            <SelectField field="quantity" selected="False" />
+            <SelectField field="sales" selected="False" />
+            <SelectField field="profit" selected="False" />
+            <SelectField field="discount" selected="False" />
+            <SelectField field="bad_order_id" selected="False" />
+            <SelectField field="bad_customer_id" selected="False" />
+            <SelectField field="bad_required" selected="False" />
+            <SelectField field="bad_quantity" selected="False" />
+            <SelectField field="bad_numeric_sales" selected="False" />
+            <SelectField field="bad_numeric_profit" selected="False" />
+            <SelectField field="bad_numeric_discount" selected="False" />
+            <SelectField field="bad_sales" selected="False" />
+            <SelectField field="bad_discount_high" selected="False" />
+            <SelectField field="bad_discount_low" selected="False" />
+            <SelectField field="basic_error_count" selected="False" />
+            <SelectField field="bad_order_date" selected="False" />
+            <SelectField field="bad_ship_date" selected="False" />
+            <SelectField field="bad_ship_sequence" selected="False" />
+            <SelectField field="total_error_count" selected="False" />
+            <SelectField field="order_month" selected="False" />
+            <SelectField field="ref_order_date" selected="False" />
+            <SelectField field="ref_ship_date" selected="False" />
+            <SelectField field="ref_ship_mode" selected="False" />
+            <SelectField field="ref_customer_id" selected="False" />
+            <SelectField field="ref_country" selected="False" />
+            <SelectField field="ref_region" selected="False" />
+            <SelectField field="ref_state" selected="False" />
+            <SelectField field="ref_city" selected="False" />
+            <SelectField field="bad_order_header" selected="False" />
+            <SelectField field="ref_customer_name" selected="False" />
+            <SelectField field="ref_segment" selected="False" />
+            <SelectField field="bad_customer_consistency" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="128">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1818" y="426" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;orders.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ013&quot;" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;order_id&quot;" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ013: Inconsistent order header&quot;" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "orders.csv"
+rule_code = "DQ013"
+field_name = "order_id"
+error_mes...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="129">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1914" y="426" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="sales_line_id" selected="False" />
+            <SelectField field="order_id" selected="False" />
+            <SelectField field="order_date" selected="False" />
+            <SelectField field="ship_date" selected="False" />
+            <SelectField field="ship_mode" selected="False" />
+            <SelectField field="customer_id" selected="False" />
+            <SelectField field="customer_name" selected="False" />
+            <SelectField field="segment" selected="False" />
+            <SelectField field="product_id" selected="False" />
+            <SelectField field="source_product_id" selected="False" />
+            <SelectField field="product_name" selected="False" />
+            <SelectField field="category" selected="False" />
+            <SelectField field="subcategory" selected="False" />
+            <SelectField field="country" selected="False" />
+            <SelectField field="region" selected="False" />
+            <SelectField field="state" selected="False" />
+            <SelectField field="city" selected="False" />
+            <SelectField field="quantity" selected="False" />
+            <SelectField field="sales" selected="False" />
+            <SelectField field="profit" selected="False" />
+            <SelectField field="discount" selected="False" />
+            <SelectField field="bad_order_id" selected="False" />
+            <SelectField field="bad_customer_id" selected="False" />
+            <SelectField field="bad_required" selected="False" />
+            <SelectField field="bad_quantity" selected="False" />
+            <SelectField field="bad_numeric_sales" selected="False" />
+            <SelectField field="bad_numeric_profit" selected="False" />
+            <SelectField field="bad_numeric_discount" selected="False" />
+            <SelectField field="bad_sales" selected="False" />
+            <SelectField field="bad_discount_high" selected="False" />
+            <SelectField field="bad_discount_low" selected="False" />
+            <SelectField field="basic_error_count" selected="False" />
+            <SelectField field="bad_order_date" selected="False" />
+            <SelectField field="bad_ship_date" selected="False" />
+            <SelectField field="bad_ship_sequence" selected="False" />
+            <SelectField field="total_error_count" selected="False" />
+            <SelectField field="order_month" selected="False" />
+            <SelectField field="ref_order_date" selected="False" />
+            <SelectField field="ref_ship_date" selected="False" />
+            <SelectField field="ref_ship_mode" selected="False" />
+            <SelectField field="ref_customer_id" selected="False" />
+            <SelectField field="ref_country" selected="False" />
+            <SelectField field="ref_region" selected="False" />
+            <SelectField field="ref_state" selected="False" />
+            <SelectField field="ref_city" selected="False" />
+            <SelectField field="bad_order_header" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="130">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1626" y="426" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;orders.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ001&quot;" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;sales_line_id&quot;" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ001: Duplicate sales_line_id&quot;" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "orders.csv"
+rule_code = "DQ001"
+field_name = "sales_line_id"
+erro...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="131">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1722" y="426" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="sales_line_id" selected="False" />
+            <SelectField field="order_id" selected="False" />
+            <SelectField field="order_date" selected="False" />
+            <SelectField field="ship_date" selected="False" />
+            <SelectField field="ship_mode" selected="False" />
+            <SelectField field="customer_id" selected="False" />
+            <SelectField field="customer_name" selected="False" />
+            <SelectField field="segment" selected="False" />
+            <SelectField field="product_id" selected="False" />
+            <SelectField field="source_product_id" selected="False" />
+            <SelectField field="product_name" selected="False" />
+            <SelectField field="category" selected="False" />
+            <SelectField field="subcategory" selected="False" />
+            <SelectField field="country" selected="False" />
+            <SelectField field="region" selected="False" />
+            <SelectField field="state" selected="False" />
+            <SelectField field="city" selected="False" />
+            <SelectField field="quantity" selected="False" />
+            <SelectField field="sales" selected="False" />
+            <SelectField field="profit" selected="False" />
+            <SelectField field="discount" selected="False" />
+            <SelectField field="bad_order_id" selected="False" />
+            <SelectField field="bad_customer_id" selected="False" />
+            <SelectField field="bad_required" selected="False" />
+            <SelectField field="bad_quantity" selected="False" />
+            <SelectField field="bad_numeric_sales" selected="False" />
+            <SelectField field="bad_numeric_profit" selected="False" />
+            <SelectField field="bad_numeric_discount" selected="False" />
+            <SelectField field="bad_sales" selected="False" />
+            <SelectField field="bad_discount_high" selected="False" />
+            <SelectField field="bad_discount_low" selected="False" />
+            <SelectField field="basic_error_count" selected="False" />
+            <SelectField field="bad_order_date" selected="False" />
+            <SelectField field="bad_ship_date" selected="False" />
+            <SelectField field="bad_ship_sequence" selected="False" />
+            <SelectField field="total_error_count" selected="False" />
+            <SelectField field="order_month" selected="False" />
+            <SelectField field="source_file" selected="True" />
+            <SelectField field="source_row_number" selected="True" />
+            <SelectField field="rule_code" selected="True" />
+            <SelectField field="field_name" selected="True" />
+            <SelectField field="error_message" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="132">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1578" y="882" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="0">
+            <Field field="source_file" order="Ascending" />
+            <Field field="source_row_number" order="Ascending" />
+            <Field field="rule_code" order="Ascending" />
+            <Field field="field_name" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file - Ascending
+source_row_number - Ascending
+rule_code - Ascending
+field_name - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="133">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1650" y="882" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">E:\OptiMargin_Phase1\alteryx\phase2_handoff\native_output\validation_errors.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>65001</CodePage>
+            <WriteBOM>False</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>validation_errors.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="126">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2022" y="750" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;orders.csv&quot;" field="source_file" size="50" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ016&quot;" field="rule_code" size="10" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;customer_id&quot;" field="field_name" size="100" type="V_WString" enabled="true" />
+            <FormulaField expression="&quot;DQ016: Inconsistent customer details&quot;" field="error_message" size="255" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>source_file = "orders.csv"
+rule_code = "DQ016"
+field_name = "customer_id"
+error_...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="82" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="True" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="False" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="True" />
+      <Destination ToolID="18" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="18" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="False" />
+      <Destination ToolID="102" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Join" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Unique" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Duplicates" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Unique" />
+      <Destination ToolID="37" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="36" Connection="Output" />
+      <Destination ToolID="37" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Unique" />
+      <Destination ToolID="87" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Duplicates" />
+      <Destination ToolID="118" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="True" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="False" />
+      <Destination ToolID="29" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="True" />
+      <Destination ToolID="36" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="False" />
+      <Destination ToolID="90" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="False" />
+      <Destination ToolID="97" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Output" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="37" Connection="Left" />
+      <Destination ToolID="45" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="37" Connection="Join" />
+      <Destination ToolID="46" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="46" Connection="Output" />
+      <Destination ToolID="47" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Unique" />
+      <Destination ToolID="48" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Duplicates" />
+      <Destination ToolID="49" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Unique" />
+      <Destination ToolID="50" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Unique" />
+      <Destination ToolID="53" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="52" Connection="Output" />
+      <Destination ToolID="53" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Duplicates" />
+      <Destination ToolID="130" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="50" Connection="Output" />
+      <Destination ToolID="51" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="51" Connection="Unique" />
+      <Destination ToolID="52" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="53" Connection="Join" />
+      <Destination ToolID="54" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="54" Connection="Output" />
+      <Destination ToolID="55" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="True" />
+      <Destination ToolID="56" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="False" />
+      <Destination ToolID="57" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="True" />
+      <Destination ToolID="58" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="True" />
+      <Destination ToolID="61" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="60" Connection="Output" />
+      <Destination ToolID="61" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="False" />
+      <Destination ToolID="128" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="58" Connection="Output" />
+      <Destination ToolID="59" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="59" Connection="Unique" />
+      <Destination ToolID="60" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="61" Connection="Join" />
+      <Destination ToolID="62" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="62" Connection="Output" />
+      <Destination ToolID="63" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="63" Connection="True" />
+      <Destination ToolID="64" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="63" Connection="False" />
+      <Destination ToolID="65" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="63" Connection="True" />
+      <Destination ToolID="67" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="63" Connection="True" />
+      <Destination ToolID="70" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="69" Connection="Output" />
+      <Destination ToolID="70" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="63" Connection="False" />
+      <Destination ToolID="126" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="67" Connection="Output" />
+      <Destination ToolID="68" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="68" Connection="Unique" />
+      <Destination ToolID="69" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="70" Connection="Join" />
+      <Destination ToolID="71" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="71" Connection="Output" />
+      <Destination ToolID="72" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="72" Connection="True" />
+      <Destination ToolID="73" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="72" Connection="False" />
+      <Destination ToolID="74" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="72" Connection="True" />
+      <Destination ToolID="75" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="72" Connection="True" />
+      <Destination ToolID="83" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="75" Connection="Output" />
+      <Destination ToolID="76" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="82" Connection="Output" />
+      <Destination ToolID="76" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="76" Connection="Left" />
+      <Destination ToolID="77" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="76" Connection="Join" />
+      <Destination ToolID="78" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="76" Connection="Left" />
+      <Destination ToolID="122" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="78" Connection="Output" />
+      <Destination ToolID="79" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="79" Connection="Unique" />
+      <Destination ToolID="80" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="79" Connection="Duplicates" />
+      <Destination ToolID="81" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="79" Connection="Unique" />
+      <Destination ToolID="85" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="83" Connection="Output" />
+      <Destination ToolID="84" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="85" Connection="Output" />
+      <Destination ToolID="86" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="87" Connection="Output" />
+      <Destination ToolID="88" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="90" Connection="Output" />
+      <Destination ToolID="91" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="91" Connection="Output" />
+      <Destination ToolID="92" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="92" Connection="True" />
+      <Destination ToolID="93" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="93" Connection="Output" />
+      <Destination ToolID="94" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="94" Connection="Output" />
+      <Destination ToolID="96" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="94" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="115" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="117" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection name="#8">
+      <Origin ToolID="119" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection name="#7">
+      <Origin ToolID="123" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection name="#6">
+      <Origin ToolID="127" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection name="#5">
+      <Origin ToolID="129" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection name="#4">
+      <Origin ToolID="131" Connection="Output" />
+      <Destination ToolID="109" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="97" Connection="Output" />
+      <Destination ToolID="98" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="98" Connection="True" />
+      <Destination ToolID="99" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="99" Connection="Output" />
+      <Destination ToolID="100" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="100" Connection="Output" />
+      <Destination ToolID="101" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="100" Connection="Output" />
+      <Destination ToolID="114" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="102" Connection="Output" />
+      <Destination ToolID="103" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="103" Connection="Output" />
+      <Destination ToolID="104" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="104" Connection="True" />
+      <Destination ToolID="105" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="105" Connection="Output" />
+      <Destination ToolID="106" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="106" Connection="Output" />
+      <Destination ToolID="108" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="106" Connection="Output" />
+      <Destination ToolID="116" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="109" Connection="Output" />
+      <Destination ToolID="132" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="114" Connection="Output" />
+      <Destination ToolID="115" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="116" Connection="Output" />
+      <Destination ToolID="117" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="118" Connection="Output" />
+      <Destination ToolID="119" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="122" Connection="Output" />
+      <Destination ToolID="123" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="128" Connection="Output" />
+      <Destination ToolID="129" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="130" Connection="Output" />
+      <Destination ToolID="131" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="132" Connection="Output" />
+      <Destination ToolID="133" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="126" Connection="Output" />
+      <Destination ToolID="127" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>02_data_validation</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="7551547c-e4a1-4bf5-a0a4-b1c7ab9d8fd8" />
+      <Telemetry>
+        <PreviousWorkflowId value="39f66610-a53a-4316-a976-39dce4a9bed1" />
+        <OriginWorkflowId value="39f66610-a53a-4316-a976-39dce4a9bed1" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

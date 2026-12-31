@@ -1,0 +1,19 @@
+source_file,source_row_number,rule_code,field_name,error_message
+targets.csv,98,DQ012,month_start,Duplicate target
+targets.csv,99,DQ017,month_start,Invalid target
+orders.csv,9578,DQ001,sales_line_id,Duplicate line ID
+orders.csv,9579,DQ002,order_id,Missing order ID
+orders.csv,9580,DQ003,customer_id,Missing customer ID
+orders.csv,9581,DQ004,sales,Negative sales
+orders.csv,9582,DQ005,quantity,Invalid quantity
+orders.csv,9583,DQ006,discount,Discount above 1
+orders.csv,9584,DQ007,discount,Negative discount
+orders.csv,9585,DQ008,order_date,Invalid date
+orders.csv,9586,DQ009,ship_date,Ship date before order date
+orders.csv,9587,DQ010,profit,Invalid numeric financial value
+orders.csv,9588,DQ015,product_name,Other missing required field
+orders.csv,9589,DQ013,order_id,Conflicting order header
+orders.csv,9590,DQ016,customer_id,Conflicting customer or product
+orders.csv,9591,DQ005,quantity,Invalid quantity
+orders.csv,9591,DQ006,discount,Discount above 1
+returns.csv,281,DQ011,order_id,Unknown or duplicate return

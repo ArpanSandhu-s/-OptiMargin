@@ -1,0 +1,86 @@
+test_conflicting_header (test_contract.ContractTests.test_conflicting_header) ... ok
+test_duplicate_line (test_contract.ContractTests.test_duplicate_line) ... ok
+test_generated_data (test_contract.ContractTests.test_generated_data) ... ok
+test_invalid_discount (test_contract.ContractTests.test_invalid_discount) ... ok
+test_missing_target (test_contract.ContractTests.test_missing_target) ... ok
+test_unknown_return (test_contract.ContractTests.test_unknown_return) ... ok
+test_full_lifecycle (test_phase2_postgres.PostgresIntegration.test_full_lifecycle) ... ok
+test_clean_exact (test_phase2_reference.ReferenceTests.test_clean_exact) ... ok
+test_contract_parity_and_tamper (test_phase2_reference.ReferenceTests.test_contract_parity_and_tamper) ... ok
+test_corruption_exact_manifest (test_phase2_reference.ReferenceTests.test_corruption_exact_manifest) ... ok
+test_incremental_context (test_phase2_reference.ReferenceTests.test_incremental_context) ... ok
+test_incremental_contract_exports_context (test_phase2_reference.ReferenceTests.test_incremental_contract_exports_context) ... ok
+test_missing_target (test_phase2_reference.ReferenceTests.test_missing_target) ... ok
+test_repeat_keys_rejected (test_phase2_reference.ReferenceTests.test_repeat_keys_rejected) ... ok
+test_reproducible (test_phase2_reference.ReferenceTests.test_reproducible) ... ok
+test_xlsx_fixture (test_superstore_adapter.SuperstoreAdapterTests.test_xlsx_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 13.327s
+
+OK
+{'lines': 485, 'orders': 240, 'returns': 13, 'targets': 96, 'revenue': Decimal('293736.80'), 'profit': Decimal('55115.41')}
+{'lines': 485, 'orders': 240, 'returns': 13, 'targets': 96, 'revenue': Decimal('293736.80'), 'profit': Decimal('55115.41')}
+{'lines': 485, 'orders': 240, 'returns': 13, 'targets': 96, 'revenue': Decimal('293736.80'), 'profit': Decimal('55115.41')}
+{'lines': 485, 'orders': 240, 'returns': 13, 'targets': 96, 'revenue': Decimal('293736.80'), 'profit': Decimal('55115.41')}
+{'lines': 485, 'orders': 240, 'returns': 13, 'targets': 96, 'revenue': Decimal('293736.80'), 'profit': Decimal('55115.41')}
+{'lines': 485, 'orders': 240, 'returns': 13, 'targets': 96, 'revenue': Decimal('293736.80'), 'profit': Decimal('55115.41')}
+PASS: PostgreSQL connection, tables, indexes and views initialized.
+Staged dim_customer: 600
+Staged dim_product: 60
+Staged dim_location: 8
+Staged dim_date: 736
+Staged fact_orders: 4,800
+Staged fact_sales: 9,576
+Staged fact_returns: 279
+Staged fact_targets: 96
+PASS: Snapshot committed atomically.
+{'lines': 9576, 'orders': 4800, 'returns': 279, 'targets': 96, 'revenue': Decimal('5655739.35'), 'profit': Decimal('1073090.37')}
+PASS: seeded lab from exact verified baseline
+PASS: additive migration and original Phase 1 baseline check
+PASS: existing lab kept intact (no reseed)
+PASS: additive migration and original Phase 1 baseline check
+{"batch_id": "5caf9259-a1d3-44d2-ad16-607177d59f77", "status": "COMPLETED", "replay": false, "input": 9951, "accepted": 9951, "rejected": 0, "errors": 0}
+{"batch_id": "ef66b4fa-b390-4dc7-bae1-676d2ee1e9d6", "status": "COMPLETED", "replay": false, "input": 9968, "accepted": 9951, "rejected": 17, "errors": 18}
+{"batch_id": "28359584-da93-4b5f-b6d0-9b4d46f04098", "status": "COMPLETED", "replay": false, "input": 1, "accepted": 0, "rejected": 1, "errors": 1}
+{"batch_id": "1039c8c3-7489-42d3-8e61-7b4d18d91d9e", "status": "COMPLETED", "replay": false, "input": 13, "accepted": 13, "rejected": 0, "errors": 0}
+IDEMPOTENT REPLAY: 1039c8c3-7489-42d3-8e61-7b4d18d91d9e COMPLETED
+{"batch_id": "3b629989-101b-4755-8402-42e9939dcd5d", "status": "REJECTED", "replay": false, "input": 13, "accepted": 0, "rejected": 13, "errors": 13}
+{"batch_id": "17e2b6b2-9519-4790-b13b-e4e7d27c5c60", "status": "COMPLETED", "replay": false, "input": 13, "accepted": 13, "rejected": 0, "errors": 0}
+PASS: Phase 1 exact baseline unchanged
+Baseline: {'lines': 9576, 'orders': 4800, 'revenue': Decimal('5655739.35'), 'profit': Decimal('1073090.37'), 'returns': 279, 'targets': 96}
+Lab: {'lines': 9600, 'orders': 4824, 'revenue': Decimal('5658139.35'), 'profit': Decimal('1073520.37'), 'returns': 281, 'targets': 96}
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | incremental_batch | incremental | COMPLETED | 13 | 13 | 0
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | accepted_distinct_orders | 12.000000 | 12.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | accepted_profit | 215.000000 | 215.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | accepted_revenue | 1200.000000 | 1200.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | accepted_rows | 13.000000 | 13.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | accepted_sales_lines | 12.000000 | 12.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | baseline_lines | 9576.000000 | 9576.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | baseline_orders | 4800.000000 | 4800.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | baseline_profit | 1073090.370000 | 1073090.370000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | baseline_returns | 279.000000 | 279.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | baseline_revenue | 5655739.350000 | 5655739.350000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | baseline_targets | 96.000000 | 96.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | exact_error_mismatches | 0.000000 | 0.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | exact_staged_payload_mismatches | 0.000000 | 0.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | input_rows | 13.000000 | 13.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_lines | 9588.000000 | 9588.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_monthly_orders | 4812.000000 | 4812.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_monthly_profit | 1073305.370000 | 1073305.370000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_monthly_revenue | 5656939.350000 | 5656939.350000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_monthly_targets | 96.000000 | 96.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_orders | 4812.000000 | 4812.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_profit | 1073305.370000 | 1073305.370000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_returns | 280.000000 | 280.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_revenue | 5656939.350000 | 5656939.350000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | lab_targets | 96.000000 | 96.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | rejected_rows | 0.000000 | 0.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | rule_failures | 0.000000 | 0.000000 | True
+1039c8c3-7489-42d3-8e61-7b4d18d91d9e | unexplained_rejections | 0.000000 | 0.000000 | True
+PASS: all persisted reconciliation checks
+Exported 9968 input rows; reference 9951 accepted, 18 rule failures.
+PASS: external accepted rows and rule/field identities equal Python reference.
+Exported 13 input rows; reference 13 accepted, 0 rule failures.
+PASS: external accepted rows and rule/field identities equal Python reference.
+{'lines': 2, 'orders': 1, 'returns': 1, 'targets': 1, 'revenue': Decimal('271.30'), 'profit': Decimal('15.23')}

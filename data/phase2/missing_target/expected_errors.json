@@ -1,0 +1,8 @@
+[
+  {
+    "source_file": "orders.csv",
+    "source_row_number": 2,
+    "rule_code": "DQ014",
+    "field_name": "order_date"
+  }
+]

@@ -1,0 +1,19 @@
+source_file,source_row_number,rule_code,field_name,error_message
+orders.csv,9578,DQ001,sales_line_id,DQ001: Duplicate sales_line_id
+orders.csv,9579,DQ002,order_id,DQ002: Validation failed for order_id
+orders.csv,9580,DQ003,customer_id,DQ003: Validation failed for customer_id
+orders.csv,9581,DQ004,sales,DQ004: Validation failed for sales
+orders.csv,9582,DQ005,quantity,DQ005: Validation failed for quantity
+orders.csv,9583,DQ006,discount,DQ006: Validation failed for discount
+orders.csv,9584,DQ007,discount,DQ007: Validation failed for discount
+orders.csv,9585,DQ008,order_date,DQ008: Validation failed for order_date
+orders.csv,9586,DQ009,ship_date,DQ009: Validation failed for ship_date
+orders.csv,9587,DQ010,profit,DQ010: Validation failed for profit
+orders.csv,9588,DQ015,product_name,Missing required field: product_name
+orders.csv,9589,DQ013,order_id,DQ013: Inconsistent order header
+orders.csv,9590,DQ016,customer_id,DQ016: Inconsistent customer details
+orders.csv,9591,DQ005,quantity,DQ005: Validation failed for quantity
+orders.csv,9591,DQ006,discount,DQ006: Validation failed for discount
+returns.csv,281,DQ011,order_id,DQ011: Orphan return order_id
+targets.csv,98,DQ012,month_start,DQ012: Duplicate target month_start
+targets.csv,99,DQ017,month_start,DQ017: Validation failed for month_start

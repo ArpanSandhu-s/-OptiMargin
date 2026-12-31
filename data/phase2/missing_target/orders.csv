@@ -1,0 +1,2 @@
+sales_line_id,order_id,order_date,ship_date,ship_mode,customer_id,customer_name,segment,product_id,source_product_id,product_name,category,subcategory,country,region,state,city,quantity,sales,profit,discount
+1,DEMO-000001,2024-11-25,2024-11-27,Second Class,C0219,Demo Customer 0219,Corporate,P011,P011,Tables Model 1,Furniture,Tables,United States,South,Georgia,Atlanta,1,405.00,58.50,0.10

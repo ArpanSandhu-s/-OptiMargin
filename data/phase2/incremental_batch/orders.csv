@@ -1,0 +1,13 @@
+sales_line_id,order_id,order_date,ship_date,ship_mode,customer_id,customer_name,segment,product_id,source_product_id,product_name,category,subcategory,country,region,state,city,quantity,sales,profit,discount
+INC-2026-001,INC-ORDER-001,2024-11-25,2024-11-27,Second Class,C0219,Demo Customer 0219,Corporate,P011,P011,Tables Model 1,Furniture,Tables,United States,South,Georgia,Atlanta,1,100.00,-5.00,0.10
+INC-2026-002,INC-ORDER-002,2024-11-25,2024-11-27,Second Class,C0219,Demo Customer 0219,Corporate,P033,P033,Binders Model 3,Office Supplies,Binders,United States,South,Georgia,Atlanta,1,100.00,20.00,0.10
+INC-2026-003,INC-ORDER-003,2024-11-25,2024-11-27,Second Class,C0219,Demo Customer 0219,Corporate,P006,P006,Chairs Model 6,Furniture,Chairs,United States,South,Georgia,Atlanta,1,100.00,20.00,0.10
+INC-2026-004,INC-ORDER-004,2024-11-13,2024-11-17,Standard Class,C0026,Demo Customer 0026,Consumer,P040,P040,Binders Model 10,Office Supplies,Binders,United States,East,New York,New York City,1,100.00,20.00,0.10
+INC-2026-005,INC-ORDER-005,2024-11-13,2024-11-17,Standard Class,C0026,Demo Customer 0026,Consumer,P027,P027,Paper Model 7,Office Supplies,Paper,United States,East,New York,New York City,1,100.00,20.00,0.10
+INC-2026-006,INC-ORDER-006,2025-12-14,2025-12-16,Second Class,C0250,Demo Customer 0250,Consumer,P001,P001,Chairs Model 1,Furniture,Chairs,United States,South,Florida,Miami,1,100.00,20.00,0.10
+INC-2026-007,INC-ORDER-007,2025-12-14,2025-12-16,Second Class,C0250,Demo Customer 0250,Consumer,P028,P028,Paper Model 8,Office Supplies,Paper,United States,South,Florida,Miami,1,100.00,20.00,0.10
+INC-2026-008,INC-ORDER-008,2025-12-14,2025-12-16,Second Class,C0250,Demo Customer 0250,Consumer,P052,P052,Accessories Model 2,Technology,Accessories,United States,South,Florida,Miami,1,100.00,20.00,0.10
+INC-2026-009,INC-ORDER-009,2024-02-21,2024-02-22,First Class,C0468,Demo Customer 0468,Corporate,P043,P043,Phones Model 3,Technology,Phones,United States,West,Washington,Seattle,1,100.00,20.00,0.10
+INC-2026-010,INC-ORDER-010,2024-02-21,2024-02-22,First Class,C0468,Demo Customer 0468,Corporate,P039,P039,Binders Model 9,Office Supplies,Binders,United States,West,Washington,Seattle,1,100.00,20.00,0.10
+INC-2026-011,INC-ORDER-011,2025-09-19,2025-09-22,First Class,C0562,Demo Customer 0562,Consumer,P048,P048,Phones Model 8,Technology,Phones,United States,South,Florida,Miami,1,100.00,20.00,0.10
+INC-2026-012,INC-ORDER-012,2024-09-22,2024-09-27,Standard Class,C0245,Demo Customer 0245,Consumer,P046,P046,Phones Model 6,Technology,Phones,United States,South,Georgia,Atlanta,1,100.00,20.00,0.10
