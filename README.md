@@ -1,10 +1,20 @@
 # OptiMargin | Retail Intelligence & Profitability Analytics
 
-An end-to-end portfolio project that turns synthetic retail transactions into validated warehouse data, financial analytics, interactive BI reports and a local web application.
+An end-to-end retail intelligence and profitability analytics platform that transforms synthetic retail transactions into validated warehouse data, financial insights, interactive BI reports and a cloud-hosted full-stack web application.
 
-**Dataset:** fictional retail data, January 2024–December 2025, generated with seed 42. All financial amounts are USD. This is a local demonstration, not a production service or real company analysis.
+**Live dashboard:** [optimargin.onrender.com](https://optimargin.onrender.com/) | [API documentation](https://optimargin.onrender.com/docs) | [API health check](https://optimargin.onrender.com/health)
 
-**Validation:** 35/35 final automated checks passed; Vite production build succeeded. [View application screenshots](#application-screenshots).
+## Live deployment
+
+The React dashboard and FastAPI service run together in a multi-stage Docker container hosted on Render. The backend connects to a migrated Neon PostgreSQL database using a dedicated read-only role. The live demo does not depend on the developer's laptop.
+
+> This is a public portfolio demonstration using synthetic data. Free-tier hosting may spin down during inactivity, so the first request can take longer. No uptime guarantee is implied.
+
+[View the dashboard screenshots](#application-screenshots) · [Explore the project architecture](#architecture) · [Run locally](#run-locally-windows-powershell)
+
+**Dataset:** fictional retail data, January 2024–December 2025, generated with seed 42. All financial amounts are USD. This is a synthetic-data portfolio demonstration, not a production enterprise service or real company analysis.
+
+**Validation:** 35/35 local automated checks passed, the Vite production and cloud Docker builds succeeded, and all six deployed dashboard pages were manually verified.
 
 ## Results
 
@@ -43,7 +53,22 @@ flowchart TD
   E --> N[Isolated incremental lab warehouse]
 ```
 
-The Phase 2 audit pipeline preserves the original Phase 1 warehouse; explicit incremental promotion affects the separate lab schema. The API uses detailed warehouse views for dynamic filters, with reconciliation against the Phase 3 KPI view. Tableau and Excel are snapshot-based deliverables; the local web app queries the API.
+The Phase 2 audit pipeline preserves the original Phase 1 warehouse; explicit incremental promotion affects the separate lab schema. The API uses detailed warehouse views for dynamic filters, with reconciliation against the Phase 3 KPI view. Tableau and Excel are snapshot-based deliverables; the web application queries the FastAPI service dynamically.
+
+### Cloud deployment architecture
+
+```mermaid
+flowchart LR
+  U[Visitors] -->|HTTPS| R
+  subgraph Render[Render Docker web service]
+    R[React dashboard] -->|Same-origin API requests| A[FastAPI]
+  end
+  A -->|TLS / read-only role| N[(Neon PostgreSQL)]
+  G[GitHub main branch] -->|Docker build and deployment| Render
+  P[Verified local PostgreSQL] -->|Selected-schema backup and restore| N
+```
+
+The cloud migration includes the main warehouse, Phase 3 analytics views, active ETL audit and staging schemas, and incremental lab schema. The earlier legacy ETL/staging schemas are excluded. Database credentials are provided through the server-side `OPTIMARGIN_DSN` environment variable and are not committed to GitHub.
 
 ## Features
 
@@ -53,6 +78,7 @@ The Phase 2 audit pipeline preserves the original Phase 1 warehouse; explicit in
 - Excel workbook with financial reporting, target analysis, discount sensitivity, pivot chart and slicers.
 - Read-only FastAPI service: filtered analytics, targets, data quality, pagination, Swagger and what-if calculations.
 - React application: executive, profitability, targets, customers, quality and discount simulator pages.
+- Cloud deployment: Docker multi-stage build, Render HTTPS hosting, Neon PostgreSQL and least-privilege database access.
 
 ## Data quality demonstration
 
@@ -101,6 +127,9 @@ npm run dev
 | backend/ | FastAPI application |
 | frontend/ | React and Vite application |
 | docs/ | Definitions, tests and portfolio evidence |
+| Dockerfile | Multi-stage frontend build and Python runtime |
+| .dockerignore | Excludes local credentials and unwanted build files |
+| backend/web.py | Serves React assets and existing FastAPI routes in one service |
 
 ## Verification and limitations
 
@@ -130,11 +159,39 @@ npm.cmd run build
 
 The live smoke checks target the demonstrated synthetic fixture and audit batch. If recreating the database, use the corresponding newly generated batch ID where supported; the Phase 6 live test fixture also references the original batch UUID. Native workflow file paths may need adjustment on a different machine.
 
-Revenue/profit are source-reported, not adjusted for refunds; an order can appear in more than one filtered category. Margins are weighted by revenue. Targets are available only at month-region grain. The web app and API are intended for localhost only, without public authentication or production hosting. Never publish credentials, proprietary data or personal account information.
+### Cloud verification
+
+| Deployment check | Result |
+|---|---|
+| Neon schema and warehouse migration | Passed |
+| Reconciled executive KPIs | Matched baseline |
+| Docker build and web service startup | Passed |
+| Executive overview, profitability, targets, customers, data quality and simulator pages | Manually verified |
+| Central region filter | Matched the local baseline |
+| Target achievement | 118.68% |
+| Data-quality audit | 9,968 processed; 17 quarantined; 18 violations |
+| 10% relative discount reduction scenario | $84,829.07 modeled incremental profit |
+
+To repeat the existing 14 API smoke checks against the public HTTPS deployment from Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -c "import sys; from scripts.phase8_smoke import run; sys.exit(run(sys.argv[1], sys.argv[2]))" "https://optimargin.onrender.com" "be9f505b-3e75-4390-b117-47a53463b007"
+```
+
+The 35/35 automated result above refers to the local final test run; cloud page checks are separate. The cloud smoke command is provided for repeatable verification.
+
+### Limitations and security
+
+- Revenue and profit are source-reported, not adjusted for refunds; an order can appear in more than one filtered category.
+- Margins are weighted by revenue. Targets are available only at month-region grain.
+- The discount simulator assumes unchanged demand, volume and cost; it is not a predictive model.
+- The public API is a read-only demonstration with no user authentication; it is intended for synthetic data only, not proprietary or personal information.
+- The cloud backend uses a restricted database role and TLS. Never publish credentials, database dumps or private environment files.
+- Free-tier compute and database quotas can affect response times and availability.
 
 ## Application screenshots
 
-Actual screenshots captured during the local demonstration. All retail records shown are synthetic.
+Actual screenshots captured during local development and verification. All retail records shown are synthetic. The interactive web application is now also available at the live deployment link above.
 
 ### Executive overview
 
