@@ -201,3 +201,16 @@ OpenAPI documentation for the local analytics service.
 14 API smoke checks, 15 backend tests and 6 frontend tests passed; the Vite production build succeeded.
 
 ![Final passing tests](docs/screenshots/Final%20passing%20tests.png)
+
+
+## Live Deployment
+
+- [Live Analytics Dashboard](https://optimargin.onrender.com/)
+- [Interactive API Documentation](https://optimargin.onrender.com/docs)
+- [API Health Check](https://optimargin.onrender.com/health)
+
+The application is deployed using Docker on Render,
+with Neon PostgreSQL as its cloud database.
+
+Note: The free hosting instance may experience a
+cold start after inactivity.
