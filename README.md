@@ -4,6 +4,8 @@ An end-to-end portfolio project that turns synthetic retail transactions into va
 
 **Dataset:** fictional retail data, January 2024–December 2025, generated with seed 42. All financial amounts are USD. This is a local demonstration, not a production service or real company analysis.
 
+**Validation:** 35/35 final automated checks passed; Vite production build succeeded. [View application screenshots](#application-screenshots).
+
 ## Results
 
 | Metric | Reconciled baseline |
@@ -102,6 +104,100 @@ npm run dev
 
 ## Verification and limitations
 
-See docs/final_verification.md for the evidence and remaining verification checklist. The screenshots and user-reported results reconcile to the synthetic baseline; local test execution and final artifact packaging are performed by the project owner.
+The final test run on the local Windows environment reported:
+
+| Verification suite | Result |
+|---|---:|
+| End-to-end API smoke checks | 14 / 14 passed |
+| Backend tests (including live PostgreSQL checks) | 15 / 15 passed |
+| Frontend unit tests | 6 / 6 passed |
+| **Total final automated checks** | **35 / 35 passed** |
+| Vite production build | Successful |
+
+Native Alteryx parity and idempotent ETL replay were also verified. The final test totals refer to these three suites; some checks overlap in coverage. See [the final verification checklist](docs/final_verification.md) for additional manual checks, and [the reported terminal results](docs/screenshots/final_test_results.txt) for the final run.
+
+Re-run the final test suites with the existing database and local API running:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\phase8_smoke.py
+$env:OM_API_LIVE = "1"
+.\.venv\Scripts\python.exe -m unittest discover -s tests\phase6 -v
+Remove-Item Env:OM_API_LIVE
+cd frontend
+npm.cmd test
+npm.cmd run build
+```
+
+The live smoke checks target the demonstrated synthetic fixture and audit batch. If recreating the database, use the corresponding newly generated batch ID where supported; the Phase 6 live test fixture also references the original batch UUID. Native workflow file paths may need adjustment on a different machine.
 
 Revenue/profit are source-reported, not adjusted for refunds; an order can appear in more than one filtered category. Margins are weighted by revenue. Targets are available only at month-region grain. The web app and API are intended for localhost only, without public authentication or production hosting. Never publish credentials, proprietary data or personal account information.
+
+## Application screenshots
+
+Actual screenshots captured during the local demonstration. All retail records shown are synthetic.
+
+### Executive overview
+
+Executive KPIs and business performance from the local FastAPI and PostgreSQL service.
+
+![Executive overview](docs/screenshots/React%20executive%20dashboard.png)
+
+### Profitability analysis
+
+Explore product profitability and profit margins across discount bands.
+
+![Profitability analysis](docs/screenshots/Profitability%20analysis.png)
+
+### Target performance
+
+Actual revenue of $5,655,739.35 versus a target of $4,765,580, yielding 118.68% achievement.
+
+![Target performance](docs/screenshots/Revenue%20vs%20target.png)
+
+### Customer analytics
+
+Top customers by revenue, with segment filters and customer-level records.
+
+![Customer analytics](docs/screenshots/Customer%20dashboard.png)
+
+### Data quality monitoring
+
+Corrupted-batch audit: 17 quarantined records, 18 rule violations and 99.83% acceptance.
+
+![Data quality monitoring](docs/screenshots/Validation%20monitoring.png)
+
+### What-if discount simulator
+
+A 10% relative discount reduction produces $84,829.07 modeled incremental profit, assuming unchanged demand, volume and cost.
+
+![What-if discount simulator](docs/screenshots/Discount%20simulator.png)
+
+### Native Alteryx validation workflow
+
+Data preparation, validation, consistency checks and accepted-record outputs.
+
+![Native Alteryx validation workflow](docs/screenshots/Native%20validation%20workflow.png)
+
+### Tableau executive dashboard
+
+Business KPIs, category profit, regional revenue and monthly trends.
+
+![Tableau executive dashboard](docs/screenshots/Tableau%20executive%20dashboard.png)
+
+### Excel financial analysis
+
+Regional sales and profit PivotTable and PivotChart with slicers.
+
+![Excel financial analysis](docs/screenshots/Excel%20pivot%20analysis.png)
+
+### FastAPI Swagger documentation
+
+OpenAPI documentation for the local analytics service.
+
+![FastAPI Swagger documentation](docs/screenshots/FastAPI%20documentation.png)
+
+### Final passing tests
+
+14 API smoke checks, 15 backend tests and 6 frontend tests passed; the Vite production build succeeded.
+
+![Final passing tests](docs/screenshots/Final%20passing%20tests.png)

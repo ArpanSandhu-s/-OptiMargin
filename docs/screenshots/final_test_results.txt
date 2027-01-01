@@ -1,0 +1,70 @@
+OptiMargin — Final local verification
+Reported terminal output, 31 December 2026
+Excerpted from the project owner's actual run. Shell prompts and unrelated warnings omitted.
+
+PASS | Health
+PASS | Baseline KPIs
+PASS | Region/date filters
+PASS | Filter options
+PASS | monthly reconciliation
+PASS | regions reconciliation
+PASS | products reconciliation
+PASS | customers reconciliation
+PASS | discounts reconciliation
+PASS | targets reconciliation
+PASS | Audit and rule failures
+PASS | Pagination
+PASS | Discount scenario
+PASS | Strict query validation
+FINAL API SMOKE: 14/14 passed
+
+test_empty_simulation (test_api.ApiTests.test_empty_simulation) ... ok
+test_filter_binding (test_api.ApiTests.test_filter_binding) ... ok
+test_health (test_api.ApiTests.test_health) ... ok
+test_kpis (test_api.ApiTests.test_kpis) ... ok
+test_list_routes_and_pagination (test_api.ApiTests.test_list_routes_and_pagination) ... ok
+test_openapi (test_api.ApiTests.test_openapi) ... ok
+test_options_schema (test_api.ApiTests.test_options_schema) ... ok
+test_simulation (test_api.ApiTests.test_simulation) ... ok
+test_target_grain (test_api.ApiTests.test_target_grain) ... ok
+test_validation (test_api.ApiTests.test_validation) ... ok
+test_all_analytics (test_live.LiveTests.test_all_analytics) ... ok
+test_audit_batch (test_live.LiveTests.test_audit_batch) ... ok
+test_filter_and_paging (test_live.LiveTests.test_filter_and_paging) ... ok
+test_health_and_baseline (test_live.LiveTests.test_health_and_baseline) ... ok
+test_scenario (test_live.LiveTests.test_scenario) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 4.233s
+
+OK
+
+> optimargin-dashboard@1.0.0 test
+> node --test tests/*.test.js
+
+✔ filters omit blanks and unknown query parameters (2.895ms)
+✔ target query uses month grain and rejects accidental segment injection by omission (0.3377ms)
+✔ target summary excludes unmatched targets and calculates ratio of sums (18.3217ms)
+✔ CSV export escapes quotes and formula-like strings (0.4454ms)
+✔ requests send encoded paths and correct JSON (2.4316ms)
+✔ API validation and network failures are visible (1.8135ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 334.1574
+
+> optimargin-dashboard@1.0.0 build
+> vite build
+
+vite v6.4.6 building for production...
+✓ 1993 modules transformed.
+dist/index.html                   0.57 kB │ gzip:   0.34 kB
+dist/assets/index-DQwDRS6h.css   13.85 kB │ gzip:   4.02 kB
+dist/assets/index-DxG0RtQS.js    35.60 kB │ gzip:  10.67 kB
+dist/assets/react-DdN8dEqA.js   143.05 kB │ gzip:  45.82 kB
+dist/assets/charts-CLEqKX48.js  407.46 kB │ gzip: 111.24 kB
+✓ built in 9.93s
